@@ -165,8 +165,8 @@ body{
 ===================================================== */
 .search-box{
   margin: 0 auto 20px auto;
-  width: 850PX;
-  max-width: 60%;
+  width: 100%;
+  max-width: 850px;
   display: flex;
   gap: 10px;
   justify-content: center;
@@ -494,25 +494,116 @@ body{
 /* =====================================================
    12. MOBILE RESPONSIVE 
 ===================================================== */
+/* =====================================================
+   12. MOBILE RESPONSIVE - FIXED
+===================================================== */
+
+/* Tablet - 768px se neeche */
+@media (max-width: 768px){
+
+  /* Search Bar - mobile par full width */
+  .search-box{
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 15px;
+  }
+
+  /* Navbar - mobile par neeche na gire */
+  .top-bar{
+    flex-wrap: wrap;
+    padding: 10px !important;
+  }
+
+  /* Banners ke bade headings chote */
+  .arabic-banner h1,
+  .sando-banner h1,
+  .section-banner h2{
+    font-size: 38px !important;
+    line-height: 1;
+  }
+
+  .bucket-text h2{
+    font-size: 36px !important;
+  }
+
+  /* Category Slider ke circle chote */
+  .cat-item{
+    min-width: 85px;
+  }
+  .cat-item img{
+    width: 75px;
+    height: 75px;
+  }
+
+  /* Food Cards ki image choti */
+  .food-img-box{
+    height: 180px;
+  }
+  .food-img{
+    height: 180px;
+  }
+
+  /* Beverages banner */
+  .beverages-banner img{
+    height: 160px;
+  }
+
+  /* Chicken image */
+  .chicken-img{
+    width: 130px;
+    height: auto;
+  }
+}
+
+/* Mobile - 576px se neeche */
 @media (max-width: 576px){
-  .arabic-banner h1{ font-size: 42px; }
-  .sando-banner img{ width: 70px; }
-  .sando-banner h1{ font-size: 38px; }
-  .sando-banner p{ font-size: 12px; }
 
-  .deals-banner img{ width: 90px; }
-  .deals-banner h1{ font-size: 36px; }
-  .deals-banner p{ font-size: 12px; }
+  .arabic-banner h1,
+  .sando-banner h1{
+    font-size: 32px !important;
+  }
 
-  .beverages-banner img{ height: 150px; }
-  .food-img{ height: 190px; }
-  .section-banner h2{ font-size: 36px; }
-  .banner-side-img{ width: 70px; }
-  .left-img{ left: 2%; }
-  .right-img{ right: 2%; }
-  .food-img-box{ height: 190px; }
+  .section-banner h2{
+    font-size: 30px !important;
+  }
 
-  .bucket-main-img{ height: 160px; border-radius: 15px; }
-  .bucket-text h2{ font-size: 38px; }
-  .food-img{ height: 140px; }
+  .bucket-text h2{
+    font-size: 30px !important;
+  }
+
+  /* Search button chota */
+  .search-Input{
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+  .search-btn{
+    padding: 10px 15px;
+  }
+
+  /* Complaint button full width */
+  .complaint-btn{
+    padding: 8px 12px;
+  }
+  .complaint-btn h3{
+    font-size: 16px;
+  }
+
+  /* Side wali banner images chupao taake text overlap na ho */
+  .banner-side-img{
+    display: none;
+  }
+
+  /* Food card ka text */
+  .food-body p{
+    height: auto;
+  }
+
+  /* Floating buttons thode andar */
+  .float-btn{
+    width: 45px;
+    height: 45px;
+    bottom: 15px;
+  }
+  .float-search{ left: 12px; }
+  .float-top{ right: 12px; }
 }
